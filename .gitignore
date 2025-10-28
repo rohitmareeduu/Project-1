@@ -1,0 +1,17 @@
+# Ignore virtual environment
+venv/
+__pycache__/
+
+# Ignore model weights
+*.h5
+
+# Ignore large files
+*.dll
+*.pyd
+
+# Ignore dataset
+dataset_blood_group/
+
+# Temporary files
+*.log
+*.tmp
